@@ -16,10 +16,9 @@ env/
 .DS_Store
 Thumbs.db
 
-# Microsoft Office temporary / lock files & local report drafts
+# Microsoft Office temporary / lock files & report documents
 ~$*
 *.tmp
-Laporan_Tugas_Besar_KB.docx
-Laporan_Tugas_Besar_KB.pdf
-Cover Tugas Besar Praktikum Kecerdasan Buatan.docx
+*.docx
+*.pdf
 scripts/
