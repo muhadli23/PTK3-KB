@@ -1,0 +1,6 @@
+method,label,best_fitness,mean_fitness,std_fitness,mean_gap_to_bf_pct,optimal_hit_rate_pct,mean_convergence_gen,mean_time_ms,speedup_vs_bf
+Config_A,"A: Baseline (P=40, G=80, pc=0.80, pm=0.15)",68.6842,68.5836,0.2013,0.1465,80.0,9.0,43.991,4.49
+Config_B,"B: Pop Kecil & Mutasi Rendah (P=20, G=80, pc=0.80, pm=0.05)",68.3211,67.0417,0.9742,2.3915,0.0,18.6,24.241,8.15
+Config_C,"C: Mutasi Tinggi / Eksplorasi (P=40, G=80, pc=0.70, pm=0.35)",68.6842,68.1681,0.5818,0.7515,20.0,18.2,42.502,4.65
+Config_D,"D: Pop Besar & Gen Panjang (P=80, G=120, pc=0.90, pm=0.15)",68.6842,68.4069,0.1663,0.4038,20.0,8.2,164.278,1.2
+Brute_Force,"Brute Force Eksak (40,320 permutasi)",68.6842,68.6842,0.0,0.0,100.0,0.0,197.598,1.0

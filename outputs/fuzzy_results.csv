@@ -1,0 +1,10 @@
+test_name,distance,readiness,mu_dekat,mu_sedang_d,mu_jauh,mu_rendah_r,mu_sedang_r,mu_tinggi_r,effectiveness_score,category,fired_rules
+"F1 (Batas Dekat, Kesiapan Max)",0.0,100.0,1.0,0.0,0.0,0.0,0.0,1.0,17.025,Rendah,"(Dekat,Tinggi)->Rendah:1.00"
+"F2 (Batas Jauh, Kesiapan Min)",15.0,0.0,0.0,0.0,1.0,1.0,0.0,0.0,82.975,Tinggi,"(Jauh,Rendah)->Tinggi:1.00"
+"F3 (Batas Dekat, Kesiapan Min)",0.0,0.0,1.0,0.0,0.0,1.0,0.0,0.0,50.0,Sedang,"(Dekat,Rendah)->Sedang:1.00"
+"F4 (Batas Jauh, Kesiapan Max)",15.0,100.0,0.0,0.0,1.0,0.0,0.0,1.0,50.0,Sedang,"(Jauh,Tinggi)->Sedang:1.00"
+F5 (Tengah-Tengah),7.5,50.0,0.0,1.0,0.0,0.0,1.0,0.0,50.0,Sedang,"(Sedang,Sedang)->Sedang:1.00"
+"F6 (Dekat, Kesiapan Sedang)",2.5,55.0,1.0,0.0,0.0,0.0,0.8,0.0,17.9505,Rendah,"(Dekat,Sedang)->Rendah:0.80"
+"F7 (Sedang, Kesiapan Rendah)",8.0,20.0,0.0,0.875,0.0,1.0,0.0,0.0,82.4093,Tinggi,"(Sedang,Rendah)->Tinggi:0.88"
+"F8 (Jauh, Kesiapan Sedang)",12.0,50.0,0.0,0.0,0.875,0.0,1.0,0.0,82.4093,Tinggi,"(Jauh,Sedang)->Tinggi:0.88"
+F9 (Transisi Sedang-Jauh),10.0,35.0,0.0,0.375,0.375,0.4,0.4,0.0,64.8168,Tinggi,"(Sedang,Rendah)->Tinggi:0.38; (Sedang,Sedang)->Sedang:0.38; (Jauh,Rendah)->Tinggi:0.38; (Jauh,Sedang)->Tinggi:0.38"

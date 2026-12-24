@@ -1,0 +1,215 @@
+{
+  "grid": {
+    "cols": 15,
+    "rows": 30,
+    "net_rows": [14, 15],
+    "costs": {
+      "base": 1.0,
+      "lunge": 2.0,
+      "strain": 3.5
+    },
+    "agent_start": [7, 22],
+    "opponent_start": [7, 7],
+    "tactical_obstacles": [
+      [5, 20],
+      [5, 21],
+      [9, 20],
+      [9, 21],
+      [6, 24],
+      [8, 24],
+      [5, 25]
+    ]
+  },
+  "target_zones": [
+    {
+      "id": 0,
+      "code": "Z1",
+      "name": "Front-Left Net",
+      "target_pos": [2, 12],
+      "agent_pos": [4, 18],
+      "opp_readiness_base": 32.0
+    },
+    {
+      "id": 1,
+      "code": "Z2",
+      "name": "Front-Center Net",
+      "target_pos": [7, 12],
+      "agent_pos": [7, 17],
+      "opp_readiness_base": 44.0
+    },
+    {
+      "id": 2,
+      "code": "Z3",
+      "name": "Front-Right Net",
+      "target_pos": [12, 12],
+      "agent_pos": [10, 18],
+      "opp_readiness_base": 34.0
+    },
+    {
+      "id": 3,
+      "code": "Z4",
+      "name": "Mid-Left Sideline",
+      "target_pos": [2, 7],
+      "agent_pos": [3, 22],
+      "opp_readiness_base": 50.0
+    },
+    {
+      "id": 4,
+      "code": "Z5",
+      "name": "Mid-Right Sideline",
+      "target_pos": [12, 7],
+      "agent_pos": [11, 22],
+      "opp_readiness_base": 48.0
+    },
+    {
+      "id": 5,
+      "code": "Z6",
+      "name": "Back-Left Corner",
+      "target_pos": [2, 2],
+      "agent_pos": [4, 26],
+      "opp_readiness_base": 26.0
+    },
+    {
+      "id": 6,
+      "code": "Z7",
+      "name": "Back-Center Baseline",
+      "target_pos": [7, 2],
+      "agent_pos": [7, 27],
+      "opp_readiness_base": 54.0
+    },
+    {
+      "id": 7,
+      "code": "Z8",
+      "name": "Back-Right Corner",
+      "target_pos": [12, 2],
+      "agent_pos": [10, 26],
+      "opp_readiness_base": 28.0
+    }
+  ],
+  "tactical": {
+    "initial_opponent_readiness": 78.0,
+    "astar_cost_reference": 9.0,
+    "readiness_cost_slope": 2.6,
+    "default_readiness_offset": 0.0,
+    "fitness_w_effectiveness": 0.65,
+    "fitness_w_movement": 0.35,
+    "cost_norm_min": 45.0,
+    "cost_norm_max": 135.0
+  },
+  "experiments": {
+    "astar_repeats": 20,
+    "astar_test_pairs": [
+      {
+        "name": "A1: Front-Left -> Base Center",
+        "start": [2, 16],
+        "goal": [7, 22],
+        "desc": "Recovery netting kiri melewati hambatan kiri-depan"
+      },
+      {
+        "name": "A2: Front-Right -> Back-Left",
+        "start": [12, 16],
+        "goal": [2, 27],
+        "desc": "Lintasan diagonal panjang melewati area hambatan tengah"
+      },
+      {
+        "name": "A3: Back-Left Corner -> Front-Right",
+        "start": [2, 28],
+        "goal": [12, 17],
+        "desc": "Keluar dari zona biaya tinggi sudut belakang ke depan kanan"
+      },
+      {
+        "name": "A4: Mid-Left -> Mid-Right",
+        "start": [2, 21],
+        "goal": [12, 21],
+        "desc": "Pergerakan lateral penuh menghindari dua penghalang tengah"
+      },
+      {
+        "name": "A5: Back-Right Corner -> Front-Center",
+        "start": [12, 28],
+        "goal": [7, 16],
+        "desc": "Recovery dari sudut kanan belakang menuju netting tengah"
+      },
+      {
+        "name": "A6: Base Center -> Back-Center",
+        "start": [7, 22],
+        "goal": [7, 28],
+        "desc": "Lintasan vertikal melalui celah sempit antar rintangan belakang"
+      }
+    ],
+    "fuzzy_test_cases": [
+      {"name": "F1 (Batas Dekat, Kesiapan Max)", "distance": 0.0, "readiness": 100.0},
+      {"name": "F2 (Batas Jauh, Kesiapan Min)", "distance": 15.0, "readiness": 0.0},
+      {"name": "F3 (Batas Dekat, Kesiapan Min)", "distance": 0.0, "readiness": 0.0},
+      {"name": "F4 (Batas Jauh, Kesiapan Max)", "distance": 15.0, "readiness": 100.0},
+      {"name": "F5 (Tengah-Tengah)", "distance": 7.5, "readiness": 50.0},
+      {"name": "F6 (Dekat, Kesiapan Sedang)", "distance": 2.5, "readiness": 55.0},
+      {"name": "F7 (Sedang, Kesiapan Rendah)", "distance": 8.0, "readiness": 20.0},
+      {"name": "F8 (Jauh, Kesiapan Sedang)", "distance": 12.0, "readiness": 50.0},
+      {"name": "F9 (Transisi Sedang-Jauh)", "distance": 10.0, "readiness": 35.0}
+    ],
+    "fuzzy_behavior_scenarios": [
+      {
+        "id": "S1_Lelah",
+        "label": "Lawan Lelah (Kesiapan -25%)",
+        "readiness_offset": -25.0,
+        "desc": "Lawan lambat pulih sehingga serangan agresif sudut sangat efektif"
+      },
+      {
+        "id": "S2_Normal",
+        "label": "Kondisi Normal (Kesiapan 0%)",
+        "readiness_offset": 0.0,
+        "desc": "Keseimbangan efektivitas penempatan sudut dan efisiensi recovery agen"
+      },
+      {
+        "id": "S3_Bugar",
+        "label": "Lawan Bugar (Kesiapan +25%)",
+        "readiness_offset": 25.0,
+        "desc": "Lawan sangat cepat siap sehingga agen menghemat biaya gerak A*"
+      }
+    ],
+    "ga_seeds": [42, 101, 202, 303, 404],
+    "ga_configs": [
+      {
+        "name": "Config_A",
+        "label": "A: Baseline (P=40, G=80, pc=0.80, pm=0.15)",
+        "pop_size": 40,
+        "generations": 80,
+        "crossover_rate": 0.80,
+        "mutation_rate": 0.15,
+        "tournament_size": 3,
+        "elitism": 2
+      },
+      {
+        "name": "Config_B",
+        "label": "B: Pop Kecil & Mutasi Rendah (P=20, G=80, pc=0.80, pm=0.05)",
+        "pop_size": 20,
+        "generations": 80,
+        "crossover_rate": 0.80,
+        "mutation_rate": 0.05,
+        "tournament_size": 3,
+        "elitism": 2
+      },
+      {
+        "name": "Config_C",
+        "label": "C: Mutasi Tinggi / Eksplorasi (P=40, G=80, pc=0.70, pm=0.35)",
+        "pop_size": 40,
+        "generations": 80,
+        "crossover_rate": 0.70,
+        "mutation_rate": 0.35,
+        "tournament_size": 3,
+        "elitism": 2
+      },
+      {
+        "name": "Config_D",
+        "label": "D: Pop Besar & Gen Panjang (P=80, G=120, pc=0.90, pm=0.15)",
+        "pop_size": 80,
+        "generations": 120,
+        "crossover_rate": 0.90,
+        "mutation_rate": 0.15,
+        "tournament_size": 3,
+        "elitism": 2
+      }
+    ]
+  },
+  "output_dir": "outputs"
+}

@@ -1,0 +1,7 @@
+test_name,start,goal,found,path_length,total_cost,nodes_expanded,repeats,mean_time_ms,std_time_ms,description
+A1: Front-Left -> Base Center,"(2, 16)","(7, 22)",True,7,11.4853,16,20,0.7717,0.1444,Recovery netting kiri melewati hambatan kiri-depan
+A2: Front-Right -> Back-Left,"(12, 16)","(2, 27)",True,12,21.3848,69,20,2.8645,0.534,Lintasan diagonal panjang melewati area hambatan tengah
+A3: Back-Left Corner -> Front-Right,"(2, 28)","(12, 17)",True,13,21.5563,68,20,2.609,0.2271,Keluar dari zona biaya tinggi sudut belakang ke depan kanan
+A4: Mid-Left -> Mid-Right,"(2, 21)","(12, 21)",True,10,14.2426,45,20,1.7023,0.0861,Pergerakan lateral penuh menghindari dua penghalang tengah
+A5: Back-Right Corner -> Front-Center,"(12, 28)","(7, 16)",True,12,19.4853,63,20,2.6168,0.445,Recovery dari sudut kanan belakang menuju netting tengah
+A6: Base Center -> Back-Center,"(7, 22)","(7, 28)",True,6,10.5,37,20,1.6088,0.317,Lintasan vertikal melalui celah sempit antar rintangan belakang

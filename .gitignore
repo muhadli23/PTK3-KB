@@ -1,0 +1,25 @@
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Microsoft Office temporary / lock files & local report drafts
+~$*
+*.tmp
+Laporan_Tugas_Besar_KB.docx
+Laporan_Tugas_Besar_KB.pdf
+Cover Tugas Besar Praktikum Kecerdasan Buatan.docx
+scripts/

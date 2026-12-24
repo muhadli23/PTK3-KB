@@ -1,0 +1,9 @@
+step,target_code,target_name,agent_from,agent_to,astar_steps,astar_cost,opp_from,opp_to,opp_distance,opp_readiness,fuzzy_effectiveness,fuzzy_category
+1,Z4,Mid-Left Sideline,"(7, 22)","(3, 22)",4,5.0,"(7, 7)","(2, 7)",5.0,78.0,20.222,Rendah
+2,Z3,Front-Right Net,"(3, 22)","(10, 18)",8,10.6569,"(2, 7)","(12, 12)",11.18,54.31,77.804,Tinggi
+3,Z5,Mid-Right Sideline,"(10, 18)","(11, 22)",4,5.8284,"(12, 12)","(12, 7)",5.0,25.75,63.344,Tinggi
+4,Z6,Back-Left Corner,"(11, 22)","(4, 26)",9,10.8284,"(12, 7)","(2, 2)",11.18,52.75,77.804,Tinggi
+5,Z1,Front-Left Net,"(4, 26)","(4, 18)",8,9.0,"(2, 2)","(2, 12)",10.0,26.0,76.893,Tinggi
+6,Z2,Front-Center Net,"(4, 18)","(7, 17)",3,6.8284,"(2, 12)","(7, 12)",5.0,26.35,62.209,Sedang
+7,Z8,Back-Right Corner,"(7, 17)","(10, 26)",9,12.2426,"(7, 12)","(12, 2)",11.18,52.43,77.804,Tinggi
+8,Z7,Back-Center Baseline,"(10, 26)","(7, 27)",3,6.8284,"(12, 2)","(7, 2)",5.0,22.35,64.817,Tinggi

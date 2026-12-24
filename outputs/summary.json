@@ -1,0 +1,200 @@
+{
+  "config_source": "C:\\Users\\Muhadli\\Desktop\\ptk3-kb\\config.json",
+  "astar_repeats": 20,
+  "court_summary": {
+    "total_cells": 450,
+    "agent_playable_cells": 162,
+    "agent_base_cells": 42,
+    "agent_lunge_cells": 83,
+    "agent_strain_cells": 37,
+    "agent_tactical_obstacles": 7
+  },
+  "fuzzy_behavior_proof": [
+    {
+      "scenario_id": "S1_Lelah",
+      "scenario_label": "Lawan Lelah (Kesiapan -25%)",
+      "readiness_offset": -25.0,
+      "bf_sequence": "Z8 -> Z5 -> Z7 -> Z6 -> Z4 -> Z1 -> Z3 -> Z2",
+      "bf_fitness": 74.555,
+      "bf_avg_effectiveness": 67.0068,
+      "bf_total_cost": 55.2843,
+      "ga_sequence": "Z8 -> Z3 -> Z1 -> Z2 -> Z5 -> Z4 -> Z6 -> Z7",
+      "ga_fitness": 74.316,
+      "description": "Lawan lambat pulih sehingga serangan agresif sudut sangat efektif"
+    },
+    {
+      "scenario_id": "S2_Normal",
+      "scenario_label": "Kondisi Normal (Kesiapan 0%)",
+      "readiness_offset": 0.0,
+      "bf_sequence": "Z4 -> Z3 -> Z5 -> Z6 -> Z1 -> Z2 -> Z8 -> Z7",
+      "bf_fitness": 68.6842,
+      "bf_avg_effectiveness": 65.1119,
+      "bf_total_cost": 67.2132,
+      "ga_sequence": "Z4 -> Z3 -> Z5 -> Z6 -> Z1 -> Z2 -> Z8 -> Z7",
+      "ga_fitness": 68.6842,
+      "description": "Keseimbangan efektivitas penempatan sudut dan efisiensi recovery agen"
+    },
+    {
+      "scenario_id": "S3_Bugar",
+      "scenario_label": "Lawan Bugar (Kesiapan +25%)",
+      "readiness_offset": 25.0,
+      "bf_sequence": "Z2 -> Z1 -> Z3 -> Z4 -> Z6 -> Z5 -> Z8 -> Z7",
+      "bf_fitness": 58.6833,
+      "bf_avg_effectiveness": 45.8882,
+      "bf_total_cost": 60.799,
+      "ga_sequence": "Z5 -> Z8 -> Z3 -> Z4 -> Z6 -> Z2 -> Z1 -> Z7",
+      "ga_fitness": 57.6813,
+      "description": "Lawan sangat cepat siap sehingga agen menghemat biaya gerak A*"
+    }
+  ],
+  "bruteforce": {
+    "total_permutations": 40320,
+    "best_sequence": [
+      "Z4",
+      "Z3",
+      "Z5",
+      "Z6",
+      "Z1",
+      "Z2",
+      "Z8",
+      "Z7"
+    ],
+    "best_fitness": 68.6842,
+    "avg_effectiveness": 65.1119,
+    "total_movement_cost": 67.2132,
+    "worst_fitness": 56.5811,
+    "mean_fitness": 61.9162,
+    "std_fitness": 1.6357,
+    "median_fitness": 61.8498,
+    "execution_time_ms": 197.598,
+    "top_5": [
+      {
+        "sequence": [
+          "Z4",
+          "Z3",
+          "Z5",
+          "Z6",
+          "Z1",
+          "Z2",
+          "Z8",
+          "Z7"
+        ],
+        "fitness": 68.6842
+      },
+      {
+        "sequence": [
+          "Z5",
+          "Z6",
+          "Z1",
+          "Z4",
+          "Z3",
+          "Z2",
+          "Z8",
+          "Z7"
+        ],
+        "fitness": 68.5154
+      },
+      {
+        "sequence": [
+          "Z4",
+          "Z8",
+          "Z3",
+          "Z5",
+          "Z1",
+          "Z2",
+          "Z6",
+          "Z7"
+        ],
+        "fitness": 68.3211
+      },
+      {
+        "sequence": [
+          "Z5",
+          "Z6",
+          "Z4",
+          "Z3",
+          "Z1",
+          "Z2",
+          "Z8",
+          "Z7"
+        ],
+        "fitness": 68.2783
+      },
+      {
+        "sequence": [
+          "Z4",
+          "Z3",
+          "Z1",
+          "Z2",
+          "Z8",
+          "Z5",
+          "Z6",
+          "Z7"
+        ],
+        "fitness": 68.2783
+      }
+    ]
+  },
+  "ga_summary": [
+    {
+      "method": "Config_A",
+      "label": "A: Baseline (P=40, G=80, pc=0.80, pm=0.15)",
+      "best_fitness": 68.6842,
+      "mean_fitness": 68.5836,
+      "std_fitness": 0.2013,
+      "mean_gap_to_bf_pct": 0.1465,
+      "optimal_hit_rate_pct": 80.0,
+      "mean_convergence_gen": 9.0,
+      "mean_time_ms": 43.991,
+      "speedup_vs_bf": 4.49
+    },
+    {
+      "method": "Config_B",
+      "label": "B: Pop Kecil & Mutasi Rendah (P=20, G=80, pc=0.80, pm=0.05)",
+      "best_fitness": 68.3211,
+      "mean_fitness": 67.0417,
+      "std_fitness": 0.9742,
+      "mean_gap_to_bf_pct": 2.3915,
+      "optimal_hit_rate_pct": 0.0,
+      "mean_convergence_gen": 18.6,
+      "mean_time_ms": 24.241,
+      "speedup_vs_bf": 8.15
+    },
+    {
+      "method": "Config_C",
+      "label": "C: Mutasi Tinggi / Eksplorasi (P=40, G=80, pc=0.70, pm=0.35)",
+      "best_fitness": 68.6842,
+      "mean_fitness": 68.1681,
+      "std_fitness": 0.5818,
+      "mean_gap_to_bf_pct": 0.7515,
+      "optimal_hit_rate_pct": 20.0,
+      "mean_convergence_gen": 18.2,
+      "mean_time_ms": 42.502,
+      "speedup_vs_bf": 4.65
+    },
+    {
+      "method": "Config_D",
+      "label": "D: Pop Besar & Gen Panjang (P=80, G=120, pc=0.90, pm=0.15)",
+      "best_fitness": 68.6842,
+      "mean_fitness": 68.4069,
+      "std_fitness": 0.1663,
+      "mean_gap_to_bf_pct": 0.4038,
+      "optimal_hit_rate_pct": 20.0,
+      "mean_convergence_gen": 8.2,
+      "mean_time_ms": 164.278,
+      "speedup_vs_bf": 1.2
+    },
+    {
+      "method": "Brute_Force",
+      "label": "Brute Force Eksak (40,320 permutasi)",
+      "best_fitness": 68.6842,
+      "mean_fitness": 68.6842,
+      "std_fitness": 0.0,
+      "mean_gap_to_bf_pct": 0.0,
+      "optimal_hit_rate_pct": 100.0,
+      "mean_convergence_gen": 0.0,
+      "mean_time_ms": 197.598,
+      "speedup_vs_bf": 1.0
+    }
+  ]
+}

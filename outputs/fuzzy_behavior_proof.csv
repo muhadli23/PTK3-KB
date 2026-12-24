@@ -1,0 +1,4 @@
+scenario_id,scenario_label,readiness_offset,bf_sequence,bf_fitness,bf_avg_effectiveness,bf_total_cost,ga_sequence,ga_fitness,description
+S1_Lelah,Lawan Lelah (Kesiapan -25%),-25.0,Z8 -> Z5 -> Z7 -> Z6 -> Z4 -> Z1 -> Z3 -> Z2,74.555,67.0068,55.2843,Z8 -> Z3 -> Z1 -> Z2 -> Z5 -> Z4 -> Z6 -> Z7,74.316,Lawan lambat pulih sehingga serangan agresif sudut sangat efektif
+S2_Normal,Kondisi Normal (Kesiapan 0%),0.0,Z4 -> Z3 -> Z5 -> Z6 -> Z1 -> Z2 -> Z8 -> Z7,68.6842,65.1119,67.2132,Z4 -> Z3 -> Z5 -> Z6 -> Z1 -> Z2 -> Z8 -> Z7,68.6842,Keseimbangan efektivitas penempatan sudut dan efisiensi recovery agen
+S3_Bugar,Lawan Bugar (Kesiapan +25%),25.0,Z2 -> Z1 -> Z3 -> Z4 -> Z6 -> Z5 -> Z8 -> Z7,58.6833,45.8882,60.799,Z5 -> Z8 -> Z3 -> Z4 -> Z6 -> Z2 -> Z1 -> Z7,57.6813,Lawan sangat cepat siap sehingga agen menghemat biaya gerak A*
